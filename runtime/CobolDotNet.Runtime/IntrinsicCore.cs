@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // Shared plumbing for the intrinsic functions (FUNCTION UPPER-CASE, NUMVAL, ...).
 //
 // Every cob_intr_* returns a fresh result field. Its type (binary or display, digits,

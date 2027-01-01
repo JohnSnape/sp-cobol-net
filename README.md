@@ -106,5 +106,6 @@ decision log [DECISIONS.md](DECISIONS.md).
 
 ## License
 
-The compiler (`compiler/`) is GPLv3, as part of GnuCOBOL. Everything else is MIT. Programs you
-write with SP COBOL are yours. See [LICENSE](LICENSE).
+The compiler (`compiler/`) is GPLv3, as part of GnuCOBOL. The runtime (`CobolDotNet.Runtime.dll`)
+is LGPLv3 or later. Everything else is MIT. Programs you write with SP COBOL are yours; when you
+give one away, follow the LGPL's terms for the runtime. See [LICENSE](LICENSE).

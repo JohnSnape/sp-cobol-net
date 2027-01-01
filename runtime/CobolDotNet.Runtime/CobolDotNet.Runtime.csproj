@@ -7,6 +7,8 @@
     <LangVersion>latest</LangVersion>
     <RootNamespace>CobolDotNet.Runtime</RootNamespace>
     <AssemblyName>CobolDotNet.Runtime</AssemblyName>
+    <Copyright>Copyright (C) 2026 John Snape; parts Copyright (C) Free Software Foundation, Inc.</Copyright>
+    <Description>SP COBOL runtime. GNU LGPL version 3 or later.</Description>
     <!-- Member names mirror libcob's C API (cob_move, cob_display, ...) on purpose,
          so generated code maps 1:1 onto GnuCOBOL's code generator. -->
     <NoWarn>$(NoWarn);IDE1006;CS8981</NoWarn>

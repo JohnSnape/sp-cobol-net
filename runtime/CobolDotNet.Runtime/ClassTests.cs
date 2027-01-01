@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // Class conditions: IF x NUMERIC / ALPHABETIC / ALPHABETIC-UPPER / ALPHABETIC-LOWER,
 // IF x OMITTED (libcob common.c cob_is_*, returning bool: generated code uses them as
 // conditions). cobc tests simple DISPLAY items inline and calls

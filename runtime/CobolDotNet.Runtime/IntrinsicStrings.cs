@@ -1,3 +1,9 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Translated from GnuCOBOL 3.2 libcob, Copyright (C) 2005-2023 Free Software Foundation, Inc.
+// (written by Roger While, Simon Sobisch, Edward Hart, Brian Tiffin).
+// C# translation Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // Intrinsic functions: strings, characters, NUMVAL family, module / exception /
 // locale information. Ported from GnuCOBOL 3.2 libcob/intrinsic.c so that a
 // function result (its type, size and bytes) is what stock GnuCOBOL produces.

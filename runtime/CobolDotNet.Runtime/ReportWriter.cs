@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // Report Writer: INITIATE / GENERATE / TERMINATE / SUPPRESS (libcob reportio.c).
 //
 // The compiler describes each RD as a set of linked tables, exactly libcob's structs:

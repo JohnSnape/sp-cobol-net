@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // Numeric editing: MOVE a number into a PICTURE like $***,**9.99,
 // ZZ,ZZ9.99CR, $$$,$$9.99, ++++9, 99/99/99 ...
 //

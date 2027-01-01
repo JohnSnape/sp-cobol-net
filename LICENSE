@@ -1,4 +1,4 @@
-SP COBOL is made of two kinds of code under two licenses.
+SP COBOL is made of three kinds of code under three licenses.
 
 1. compiler/  -- GPL version 3 or later (see compiler/COPYING).
    The compiler is GnuCOBOL 3.2 (Copyright Free Software Foundation, Inc.)
@@ -7,11 +7,18 @@ SP COBOL is made of two kinds of code under two licenses.
    GnuCOBOL. The cobc.exe shipped inside the SDK package is built from
    GnuCOBOL 3.2 plus that patch.
 
-2. Everything else (runtime/, sdk/, editor/, templates/, tools/, samples/,
-   docs) -- the MIT License below.
+2. runtime/CobolDotNet.Runtime/ (CobolDotNet.Runtime.dll) -- GNU Lesser General
+   Public License version 3 or later (see COPYING.LESSER and COPYING in that
+   folder). Parts of it are translated from GnuCOBOL's runtime library, libcob,
+   Copyright Free Software Foundation, Inc.
 
-Programs you write and build with SP COBOL are yours; neither license
-applies to them.
+3. Everything else (runtime/CobolDotNet.Forms/, runtime/copy/, sdk/, editor/,
+   templates/, tools/, samples/, docs) -- the MIT License below.
+
+Programs you write with SP COBOL are yours, to license as you like. They use
+CobolDotNet.Runtime.dll, so when you give one to others, the LGPL asks you to
+say that it does, include COPYING.LESSER and COPYING, say where the runtime's
+source can be had, and let people use a changed copy of the DLL in its place.
 
 -----------------------------------------------------------------------------
 MIT License

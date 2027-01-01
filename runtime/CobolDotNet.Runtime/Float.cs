@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // COMP-1 (float) and COMP-2 (double) items, as libcob converts and prints them.
 //
 //   double -> decimal   exact binary value rounded to 96 significant digits, trailing zeros

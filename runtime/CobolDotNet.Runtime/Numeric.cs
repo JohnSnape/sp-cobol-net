@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // Numeric encode/decode.  Every numeric operation goes through one exact
 // representation: (BigInteger value, int scale) meaning value × 10^-scale.
 // That keeps the rules in one place: decode any USAGE, do the math, encode.

@@ -23,6 +23,9 @@ dotnet build (Join-Path $proj 'runtime\CobolDotNet.Forms\CobolDotNet.Forms.cspro
 if ($LASTEXITCODE -ne 0) { throw 'runtime build failed' }
 Get-ChildItem "$stage\cobolrt" | Where-Object { $_.Name -notmatch '^CobolDotNet\.(Runtime|Forms)\.(dll|pdb|xml)$' } | Remove-Item -Force
 
+# the runtime is LGPL: its license texts travel with it
+Copy-Item "$proj\runtime\CobolDotNet.Runtime\COPYING", "$proj\runtime\CobolDotNet.Runtime\COPYING.LESSER" "$stage\cobolrt"
+
 # 2. compiler toolset
 Copy-Item 'D:\vcobol-cs\bin\cobc.exe', 'D:\vcobol-cs\bin\libcob-4.dll' "$stage\tools\bin"
 foreach ($d in 'libgmp-10.dll', 'libintl-8.dll', 'libiconv-2.dll', 'libwinpthread-1.dll') { Copy-Item (Join-Path $ucrt $d) "$stage\tools\bin" }

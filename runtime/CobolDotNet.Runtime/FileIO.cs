@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // File I/O: ORGANIZATION SEQUENTIAL, LINE SEQUENTIAL, RELATIVE (INDEXED: see IndexedFile.cs).
 //
 // Behavior follows GnuCOBOL 3.2's libcob/fileio.c: the same entry points (cob_open,

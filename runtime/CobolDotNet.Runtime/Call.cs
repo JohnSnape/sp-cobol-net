@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // CALL and CANCEL.
 //
 // Every non-nested program's entry method carries [CobolProgram("NAME")]. CALL "NAME"

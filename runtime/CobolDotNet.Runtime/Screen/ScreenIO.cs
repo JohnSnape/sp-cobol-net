@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // Screen I/O engine: SCREEN SECTION, DISPLAY/ACCEPT ... LINE/COL, and plain ACCEPT.
 // Positioning rules follow GnuCOBOL's screenio.c so programs lay out the same;
 // the code is written fresh against the ScreenGrid model.

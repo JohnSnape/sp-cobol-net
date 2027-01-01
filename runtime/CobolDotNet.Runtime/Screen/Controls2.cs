@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // More controls by CALL (design: CONTROLS.md), continued:
 //   SP-PROGRESS / SP-PROGRESS-STEP / SP-PROGRESS-END   (ProgressBar)
 //   SP-EDIT-TEXT                                       (multi-line TextBox / RichTextBox)

@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // ORGANIZATION INDEXED: SP COBOL's own simple format (user's decision, 2026-11-24).
 //
 // Stock GnuCOBOL keeps indexed files in an external library (Berkeley DB, VBISAM, ...);

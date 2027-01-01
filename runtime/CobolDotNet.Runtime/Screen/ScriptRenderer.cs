@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // Headless renderer for automated tests: keystrokes come from a script, and the
 // screen is printed as text at every ACCEPT and at the end of the program.
 //

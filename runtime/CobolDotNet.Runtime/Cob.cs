@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // The runtime API that generated code calls.  Names deliberately match
 // libcob's C functions (cob_move, cob_display, ...) because the C# comes
 // from GnuCOBOL's code generator; behavior is written fresh in C#.

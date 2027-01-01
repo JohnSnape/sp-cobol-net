@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // DIVIDE ... GIVING q REMAINDER r (libcob numeric.c cob_div_quotient / cob_div_remainder).
 //
 // The quotient is stored first (rounded or truncated to its field), then the remainder is

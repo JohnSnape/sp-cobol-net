@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // Binary (COMP / COMP-5) and packed fast paths.
 //
 // cobc's code optimizer (codeoptim.c) normally writes these as small static C

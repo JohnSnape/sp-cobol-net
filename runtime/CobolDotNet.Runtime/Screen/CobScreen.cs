@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // SCREEN SECTION data structures.  The generated code builds one CobScreen per
 // screen item and links them with COB_SET_SCREEN (same shape as libcob's
 // cob_screen, so GnuCOBOL's code generator output maps 1:1).

@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // INSPECT (TALLYING / REPLACING / CONVERTING) and UNSTRING.
 //
 // Same entry points and the same algorithm as GnuCOBOL 3.2's libcob/strings.c, so results

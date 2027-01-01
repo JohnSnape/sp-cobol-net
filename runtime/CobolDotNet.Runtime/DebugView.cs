@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // COBOL names in the Visual Studio debugger.
 //
 // For each program the compiler emits one property per data item, named after the COBOL

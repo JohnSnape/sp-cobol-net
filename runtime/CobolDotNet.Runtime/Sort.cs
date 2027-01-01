@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // SORT and MERGE (file sort through an SD) and SORT of a table (libcob fileio.c / common.c).
 //
 // File SORT/MERGE: records arrive through USING files or RELEASE, are held in memory, and

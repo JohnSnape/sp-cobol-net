@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // Keyboard editing of ACCEPT fields on a character screen.  Shared by the
 // console renderer and the scripted (test) renderer, so tests exercise the
 // exact editing rules a user gets.

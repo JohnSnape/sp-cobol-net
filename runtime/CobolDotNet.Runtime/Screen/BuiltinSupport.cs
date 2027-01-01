@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // What built-in routines in other assemblies (CobolDotNet.Forms: SP-FORM-SHOW ...) need from
 // the runtime: the CALL's arguments, the COBOL data description of an argument (the names the
 // compiler writes for the debugger), and reading / writing a field's value.

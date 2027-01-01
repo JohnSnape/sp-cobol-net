@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // STRING statement:
 //   cob_string_init (dst, pointer-or-null)
 //   { cob_string_delimited (dlm-or-null = SIZE); cob_string_append (src); } ...

@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // Windows dialogs from COBOL: CALL "SP-MESSAGE", "SP-INPUT", "SP-OPEN-FILE", "SP-SAVE-FILE",
 // "SP-PICK-FOLDER", "SP-PICK-LIST" (design: DIALOGS.md).
 //

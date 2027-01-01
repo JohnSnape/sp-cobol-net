@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (C) 2026 John Snape.
+// Part of the SP COBOL runtime: see COPYING.LESSER and COPYING. No warranty.
+
 // More Windows Forms controls by CALL (design: CONTROLS.md), on the same pattern as
 // Dialogs.cs: the runtime reads the arguments, a renderer with IDialogRenderer shows the
 // real control, anything else gets a text version on the 80x25 screen.
