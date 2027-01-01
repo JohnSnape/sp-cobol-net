@@ -120,13 +120,14 @@ public static partial class Cob
 
     static Dictionary<string, MethodInfo> builtins;
 
-    static bool formsTried;
+    static bool formsTried, cobAdded;
 
     static MethodInfo Builtin(string name)
     {
-        if (builtins == null)
+        // not "builtins == null": a Windows program has registered the form routines already
+        if (!cobAdded)
         {
-            builtins = new Dictionary<string, MethodInfo>(StringComparer.OrdinalIgnoreCase);
+            cobAdded = true;
             AddBuiltins(typeof(Cob));
         }
         if (builtins.TryGetValue(name, out var b)) return b;

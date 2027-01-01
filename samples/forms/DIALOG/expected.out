@@ -1,0 +1,2 @@
+DIALOG stopped with an error: a Message dialog can't be shown while the forms test script (COB_FORMS_SCRIPT) runs: test dialogs in a console program with COB_SCREEN=script
+rc=1
